@@ -5,14 +5,14 @@
   <clipPath id="bar-light"><rect x="25" y="50" width="445" height="10" rx="5"/></clipPath>
   <rect x="25" y="50" width="445" height="10" rx="5" fill="#F2F2F2"/>
   <g clip-path="url(#bar-light)">
-    <rect x="25.00" y="50" width="103.43" height="10" fill="#178600"/>
-    <rect x="128.43" y="50" width="82.65" height="10" fill="#41B883"/>
-    <rect x="211.08" y="50" width="73.92" height="10" fill="#3572A5"/>
-    <rect x="285.00" y="50" width="73.31" height="10" fill="#3178C6"/>
-    <rect x="358.31" y="50" width="70.77" height="10" fill="#F1E05A"/>
-    <rect x="429.07" y="50" width="24.83" height="10" fill="#663399"/>
-    <rect x="453.90" y="50" width="8.31" height="10" fill="#355570"/>
-    <rect x="462.21" y="50" width="7.63" height="10" fill="#E34C26"/>
+    <rect x="25.00" y="50" width="103.33" height="10" fill="#178600"/>
+    <rect x="128.33" y="50" width="82.58" height="10" fill="#41B883"/>
+    <rect x="210.91" y="50" width="73.92" height="10" fill="#3572A5"/>
+    <rect x="284.83" y="50" width="73.24" height="10" fill="#3178C6"/>
+    <rect x="358.07" y="50" width="70.92" height="10" fill="#F1E05A"/>
+    <rect x="428.99" y="50" width="24.94" height="10" fill="#663399"/>
+    <rect x="453.92" y="50" width="8.30" height="10" fill="#355570"/>
+    <rect x="462.22" y="50" width="7.62" height="10" fill="#E34C26"/>
     <rect x="469.84" y="50" width="0.16" height="10" fill="#8C8C8C"/>
   </g>
   <circle cx="30" cy="84" r="5" fill="#178600"/>
@@ -33,5 +33,5 @@
   <text x="273" y="128" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5A5A5A">HTML<tspan fill="#8C8C8C"> 1.7%</tspan></text>
   <circle cx="260" cy="144" r="5" fill="#8C8C8C"/>
   <text x="273" y="148" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#5A5A5A">Other<tspan fill="#8C8C8C"> 0.0%</tspan></text>
-  <text x="470" y="183" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#8C8C8C">updated 2026-12-08</text>
+  <text x="470" y="183" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#8C8C8C">updated 2026-12-09</text>
 </svg>
