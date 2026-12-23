@@ -39,7 +39,7 @@ src="https://raw.githubusercontent.com/TranceMeli/Mentorensuche/main/mentor_gesu
 
 I'm a software developer who enjoys building practical applications, exploring new technologies and continuously improving existing projects.
 
-After completing my training as a Software Developer *(Fachinformatikerin für Anwendungsentwicklung)*, I'm focusing on **Full Stack development** with **ASP.NET Core + React** and **Django + Vue**, while also exploring **data analysis** and **2D game development** with Godot.
+After completing my training as a Software Developer *(Fachinformatikerin für Anwendungsentwicklung)*, I'm focusing on **Full Stack development** with **ASP.NET Core + React** and **Django + Vue**, and have expanded my stack with **Java + Spring Boot**, **PHP + Symfony** and **Nuxt**. Automated testing with CI pipelines is part of how I build. I'm also exploring **data analysis** and **2D game development** with Godot.
 
 I use AI as a development companion for brainstorming, code reviews and exploring different implementation approaches, while making sure I understand and adapt the final solution.
 
@@ -65,6 +65,10 @@ src="assets/portfolio-preview.png"
 
 | Project | Stack | What it is |
 |:--|:--|:--|
+| [**Athena**](https://github.com/TranceMeli/Athena) | Nuxt · ASP.NET Core · PostgreSQL | Platform for creative portfolios with two-step verification and a studio area (in progress) |
+| [**CrowPay**](https://github.com/TranceMeli/CrowPay) | React · Java · Spring Boot · PostgreSQL | Simulated payment platform with a double-entry ledger (in progress) |
+| [**Messenger**](https://github.com/TranceMeli/Messenger) | Vue · ASP.NET Core | A community messenger that brings people together (in progress) |
+| [**DönerCrime**](https://github.com/TranceMeli/DoenerShop) | Vue 3 · Symfony · SQLite | Self-service kiosk with configurator, kitchen board and a tongue-in-cheek crime score |
 | [**JobMatch**](https://github.com/TranceMeli/JobMatch) | React · ASP.NET Core · .NET 10 | Two-sided job matching platform for job seekers and companies |
 | [**CheckIn**](https://github.com/TranceMeli/CheckIn) | React · ASP.NET Core · .NET 10 · MSSQL | Attendance tracking with JWT refresh token rotation, roles and an analytics dashboard |
 | [**ApplicationTracker**](https://github.com/TranceMeli/ApplicationTracker) | Vue 3 · Django REST · SQLite | Job application tracker with configurable fields, attachments and DE/EN interface |
@@ -88,24 +92,42 @@ src="assets/portfolio-preview.png"
 #### `# Languages & Frameworks`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cpy%2Cjs%2Chtml%2Ccss%2Creact%2Cvue%2Cdjango%2Cnodejs&perline=10&theme=dark">
-  <img src="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cpy%2Cjs%2Chtml%2Ccss%2Creact%2Cvue%2Cdjango%2Cnodejs&perline=10&theme=light" alt="C#, .NET, Python, JavaScript, HTML, CSS, React, Vue, Django, Node.js">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cjava%2Cphp%2Cpy%2Cjs%2Cts%2Chtml%2Ccss%2Csass%2Ctailwind%2Cdotnet%2Cspring%2Csymfony%2Cdjango%2Cflask%2Cnodejs%2Creact%2Cvue%2Cnuxtjs%2Cvite&perline=10&theme=dark">
+  <img src="https://skillicons.dev/icons?i=cs%2Cjava%2Cphp%2Cpy%2Cjs%2Cts%2Chtml%2Ccss%2Csass%2Ctailwind%2Cdotnet%2Cspring%2Csymfony%2Cdjango%2Cflask%2Cnodejs%2Creact%2Cvue%2Cnuxtjs%2Cvite&perline=10&theme=light" alt="C#, Java, PHP, Python, JavaScript, TypeScript, HTML, CSS, Sass, Tailwind CSS, .NET, Spring Boot, Symfony, Django, Flask, Node.js, React, Vue, Nuxt, Vite">
 </picture>
 
 #### `# Databases & Data`
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Csqlite&perline=10&theme=dark">
-  <img src="https://skillicons.dev/icons?i=mysql%2Csqlite&perline=10&theme=light" alt="MySQL, SQLite">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cmysql%2Csqlite&perline=10&theme=dark">
+  <img src="https://skillicons.dev/icons?i=postgres%2Cmysql%2Csqlite&perline=10&theme=light" alt="PostgreSQL, MySQL, SQLite">
 </picture>
 
 <br>
 
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" alt="Microsoft SQL Server">
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJibGFjayIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPlBvd2VyIEJJPC90aXRsZT48cGF0aCBkPSJNMTAgMTJhMSAxIDAgMCAxIDEgMXYxMUg0YTEgMSAwIDAgMS0xLTFWMTNhMSAxIDAgMCAxIDEtMWg2Wm0tMi0uNVY3YTEgMSAwIDAgMSAxLTFoNmExIDEgMCAwIDEgMSAxdjE3aC00LjVWMTNhMS41IDEuNSAwIDAgMC0xLjUtMS41SDhabTUtNlYxYTEgMSAwIDAgMSAxLTFoNmExIDEgMCAwIDEgMSAxdjIyYTEgMSAwIDAgMS0xIDFoLTMuNVY3QTEuNSAxLjUgMCAwIDAgMTUgNS41aC0yWiIvPjwvc3ZnPg%3D%3D" alt="Power BI">
 <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPlRhYmxlYXU8L3RpdGxlPjxwYXRoIGQ9Ik0xMS42NTQuMTc0VjIuMzc3SDkuNjgydi41OGgxLjk3MlY1LjE2aC42OTZWMi45NTdoMS45N3YtLjU4aC0xLjk3Vi4xNzRoLS4zNDh6bTYuMDMgMi4yNjJsLS4wMDIgMS42MjN2MS42MjNoLTIuOTU3di45MjdoMi45NTd2My4xODhIMTguNzI1bC4wMTEtMS41ODIuMDItMS41NzYgMS40NjUtLjAyIDEuNDYtLjAxdi0uOTI3SDE4LjcyOFYyLjQzNmgtLjUyMnptLTEyLjQwNy4wNlY1LjY4NkgyLjI5MXYuOTI1SDUuMjc3VjkuODAxaC45ODVWNi42MWgzLjAxM3YtLjkyNUg2LjI2MlYyLjQ5Nkg1Ljc3em02LjA4NiA1LjI3djMuNTkzSDguMDZ2MS4xODhoMy4zMDR2My41OTZoMS4yOHYtMy41OTZIMTUuOTUzdi0xLjE4OEgxMi42NDNWNy43NjZoLS42Mzd6bTkuNzIxIDEuNTV2Mi4yMjFoLTIuMDEydi44MTFoMi4wMTJ2Mi4yNjFoLjg4N3YtMi4yNjFIMjR2LS44MTFoLTIuMDI5VjkuMzE3aC0uNDIyem0tMTkuMTExLjEzMVYxMS42MjFIMHYuNjIxSDEuOTczdjIuMTk0SDIuNjR2LTIuMTk0aDJ2LS42MkgyLjYwOVY5LjQ0NmgtLjMxOHptMTUuNzA5IDQuNTE2djMuMjU0aC0zLjAxNnYuOTI3aDMuMDE2djMuMjE3aDEuMDcydi0zLjIxNkgyMS43NHYtLjkyOEgxOC43NTR2LTMuMjU0aC0uNTMzem0tMTIuNDYzLjAwOHYzLjI0NkgyLjI2MnYuOTI4aDIuOTU3djMuMTg5SDYuMzJ2LTMuMTg5aDIuOTU1di0uOTI4SDYuMzJWMTMuOTdoLS41NXptNi4zMTYgNC41NzhsLjAwMiAxLjEwM3YxLjFIOS41NjZ2LjgxMmgxLjk3MXYyLjI2MmguOTI4bC4wMTItMS4xMTkuMDE3LTEuMTQzSDE0LjQ2M3YtLjgxMmgtMlYxOC41NDloLS40NjV6Ii8%2BPC9zdmc%2B" alt="Tableau">
+
+#### `# Testing & DevOps`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cgithubactions&perline=10&theme=dark">
+  <img src="https://skillicons.dev/icons?i=docker%2Cgithubactions&perline=10&theme=light" alt="Docker, GitHub Actions">
+</picture>
+
+<br>
+
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright">
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest">
+<img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest">
+<img src="https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="xUnit">
+<img src="https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit">
+<img src="https://img.shields.io/badge/PHPUnit-366488?style=for-the-badge&logo=php&logoColor=white" alt="PHPUnit">
+<img src="https://img.shields.io/badge/Allure_Report-FF7F50?style=for-the-badge" alt="Allure Report">
 
 #### `# Tools`
 
